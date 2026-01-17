@@ -1,0 +1,2 @@
+# Tales-of-Androgyny_chinese_translations
+仅用于文本处理相关的技术研究与说明，不包含游戏资源或任何第三方汉化文件。
