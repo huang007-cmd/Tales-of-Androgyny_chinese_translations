@@ -1,0 +1,36 @@
+{
+com.badlogic.gdx.graphics.g2d.BitmapFont: { 
+	toggle-label: { file: Toggle Label.fnt }, 
+	toggle-selection: { file: Toggle Selection.fnt },
+	tooltip: { file: Tooltip.fnt },
+	toggle-deselection: { file: Toggle Deselection.fnt }
+},
+com.badlogic.gdx.graphics.Color: {
+	white: { a: 1, b: 1, g: 1, r: 1 },
+	gray: { a: 1, b: .5, g: .5, r: .5 },
+	black: { a: 1, b: 0, g: 0, r: 0 }
+},
+com.badlogic.gdx.scenes.scene2d.ui.Button$ButtonStyle: {
+	default: { down: DeselectedClick, up: Selected },
+	toggle: { down: DeselectedClick, checked: Selected, up: Deselected },
+	done: { down: DonePress, over: DoneHighlight, up: Done }
+},
+com.badlogic.gdx.scenes.scene2d.ui.Label$LabelStyle: {
+	default: { font: tooltip },
+	toggle-label: { font: toggle-label }
+},
+com.badlogic.gdx.scenes.scene2d.ui.TextButton$TextButtonStyle: {
+	deselected: {down: DeselectedClick, up: Deselected, over: DeselectedHighlight, font: toggle-deselection},
+	selected: { down: DeselectedClick, up: Selected, over: DeselectedHighlight, font: toggle-selection},
+	tooltip: { up: TooltipBox, font: tooltip}
+},
+com.badlogic.gdx.scenes.scene2d.ui.TextField$TextFieldStyle: {
+	default: { selection: white, background: TextBoxBackground, font: tooltip, fontColor: white, cursor: TextBoxCursor }
+},
+com.badlogic.gdx.scenes.scene2d.ui.Window$WindowStyle: {
+	default: { titleFont: toggle-label, background:TextBoxBackground, titleFontColor: white },
+	dialog: { titleFont: toggle-label, background: TextBoxBackground, titleFontColor: white, stageBackground: TextBoxBackground}
+},
+
+
+}
